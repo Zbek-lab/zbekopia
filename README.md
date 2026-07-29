@@ -11,3 +11,7 @@ Le dépôt est configuré pour être déployé automatiquement avec Cloudflare W
 - Nom du projet Cloudflare : `zbekopia`
 
 La configuration se trouve dans `wrangler.jsonc`.
+
+
+## v1.1
+Navigation de marque harmonisée et bloc News sur la page d’accueil.
