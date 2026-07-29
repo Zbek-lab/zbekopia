@@ -1,0 +1,22 @@
+# Zbekopia
+
+Zbekopia est un guide francophone consacré à Pokémon Pokopia.
+
+Le site rassemble notamment :
+- les fiches Pokémon ;
+- les habitats ;
+- les objets ;
+- les crafts ;
+- les astuces ;
+- les solutions par zone.
+
+URL principale :
+https://zbekopia.com/
+
+Pages principales :
+https://zbekopia.com/pokemon.html
+https://zbekopia.com/habitats.html
+https://zbekopia.com/objets.html
+https://zbekopia.com/crafts.html
+https://zbekopia.com/astuces.html
+https://zbekopia.com/soluce.html
