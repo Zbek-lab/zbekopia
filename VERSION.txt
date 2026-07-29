@@ -1,1 +1,2 @@
-Zbekopia v1.2
+Zbekopia v1.3
+Navigation d’origine conservée. Petit logo Zbekopia placé dans le cartouche de section, devant son intitulé.

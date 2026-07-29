@@ -163,3 +163,8 @@ button,a,input,select{touch-action:manipulation}
 }
 @media(max-width:420px){h1{font-size:clamp(1.8rem,11vw,2.65rem)!important}.lead{font-size:.98rem}.nav a{min-width:64px}.site-footer{padding-left:14px!important;padding-right:14px!important}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Zbekopia v1.3 — petit logo dans le cartouche de section, navigation d’origine conservée */
+.eyebrow.zbekopia-eyebrow:before{display:none!important;content:none!important}
+.eyebrow.zbekopia-eyebrow{gap:8px!important}
+.eyebrow.zbekopia-eyebrow img{width:22px!important;height:22px!important;object-fit:contain!important;display:block!important;flex:0 0 22px!important}
