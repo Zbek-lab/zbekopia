@@ -1,0 +1,9 @@
+Zbekopia V53.1 — configuration Cloudflare Workers Static Assets
+
+Réglages Cloudflare obligatoires :
+- Build command : laisser vide
+- Deploy command : npx wrangler deploy
+- Root directory : /
+
+Ne pas utiliser : npx wrangler deploy --assets .
+Le fichier .assetsignore exclut node_modules et les fichiers techniques.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Icône kawaii Zbekopia">
+<defs><filter id="s" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#654a91" flood-opacity=".25"/></filter></defs>
+<g filter="url(#s)"><path d="M45 31h38v42H45z" fill="#4f515e" stroke="#322b49" stroke-width="4" rx="4"/><path d="M51 37h26v6H51zm0 12h20v5H51zm0 10h23v5H51z" fill="#d7d8df"/>
+<path d="M27 76c0-19 12-34 27-34 4 0 7 1 10 3 3-2 7-3 10-3 15 0 27 15 27 34 0 19-14 29-37 29S27 95 27 76z" fill="#f5a9d6" stroke="#6e51a4" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="52" cy="72" r="3.5" fill="#34283f"/><circle cx="76" cy="72" r="3.5" fill="#34283f"/><path d="M57 82c5 4 9 4 14 0" fill="none" stroke="#34283f" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="44" cy="82" rx="7" ry="4" fill="#ff85b9" opacity=".65"/><ellipse cx="84" cy="82" rx="7" ry="4" fill="#ff85b9" opacity=".65"/>
+</g></svg>

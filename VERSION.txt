@@ -1,0 +1,5 @@
+Zbekopia v1.0
+Base : PokoLab v53.1 Cloudflare fiable
+Rebranding uniquement : identité Zbekopia, logo et favicon.
+DA pastel et icônes Métamorph intégralement conservées.
+Aucun bloc News ni nouvelle fonctionnalité ajouté.

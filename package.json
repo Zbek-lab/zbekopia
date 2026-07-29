@@ -1,0 +1,12 @@
+{
+  "name": "zbekopia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zbekopia — guide francophone de Pokémon Pokopia",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.114.0"
+  }
+}
