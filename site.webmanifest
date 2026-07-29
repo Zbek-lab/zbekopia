@@ -1,0 +1,21 @@
+{
+  "name": "Zbekopia — Guide Pokémon Pokopia",
+  "short_name": "Zbekopia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffafc",
+  "theme_color": "#f5d7ff",
+  "lang": "fr-FR",
+  "icons": [
+    {
+      "src": "images/ui/zbekopia-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/ui/zbekopia-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
